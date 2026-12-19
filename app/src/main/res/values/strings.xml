@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Sathi</string>
+    <string name="tagline">Real conversations, warm connections</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_wallet">Wallet</string>
+    <string name="nav_profile">Profile</string>
+    <string name="local_mode_notice">Running in local preview mode. Enable Firebase to unlock live cloud chat and remote video calls.</string>
+    <string name="sandbox_billing_notice">Sandbox Test Mode: Coin pack purchases are simulated locally for preview.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Sathi",
+  "description": "Real-time chat, video calling, and coin-based call packs with secure Google Sign-In.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
